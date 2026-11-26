@@ -23,7 +23,7 @@ input_data=pd.DataFrame({
     'Tenure Months':[tenure],
     'Monthly Charges':[monthly_charges],
     'Contract_One_year':[1 if Contract=='One year' else 0],
-    'Contract_Two year':[1 if Contract='Two year' else 0]
+    'Contract_Two year':[1 if Contract=='Two year' else 0]
 })
 
 # predict and display the results
