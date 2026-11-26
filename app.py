@@ -3,7 +3,12 @@ import pandas as pd
 import streamlit as st
 
 # Load the model
-model=joblib.load('Default Catboost.pkl')
+@st.cache_resource
+   def load_model():
+     return joblib.load('Default Catboost.pkl')
+
+
+   model = load_model()
 
 st.title('Telecom Customer Churn Predictor')
 st.write('Adjust customer details below to predict churn risk.')
